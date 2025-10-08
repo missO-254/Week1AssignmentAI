@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f9f9ff;
+  color: #333;
+}
+
+header.main-header {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(90deg, #673ab7, #512da8);
+  color: white;
+}
+
+nav {
+  background: #fff;
+  text-align: center;
+  padding: 1rem 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+nav a {
+  color: #444;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 600;
+}
+
+nav a.active, nav a:hover {
+  color: #673ab7;
+  border-bottom: 2px solid #673ab7;
+}
+
+#courses-section {
+  text-align: center;
+  padding: 2rem;
+}
+
+#courses-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.course-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  transition: 0.3s;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.course-card h3 {
+  color: #512da8;
+}
+
+.course-card button {
+  background: #673ab7;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.course-card button:hover {
+  background: #512da8;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #f1f1f1;
+  color: #555;
+  font-size: 0.9rem;
+}
